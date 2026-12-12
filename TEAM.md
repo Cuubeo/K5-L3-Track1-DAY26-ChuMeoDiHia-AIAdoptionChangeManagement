@@ -20,6 +20,6 @@
 
 ### BuiAnhDung-2A202603687
 
-- **Công việc đã làm:** Chưa ghi.
-- **Minh chứng:** Chưa ghi.
-- **Điều đã học:** Chưa ghi.
+- **Công việc đã làm:** quyết định cách rà lỗi, ngưỡng `M1`/`M2`, điều kiện Dừng, quy tắc ưu tiên và nhận đo baseline; rà Khối B và memo do AI soạn nháp bằng cách đối chiếu rubric, xem công thức và so với mục 2.
+- **Minh chứng:** [report/dashboard-v2.md](report/dashboard-v2.md), mục 6; [report/decision-memo.md](report/decision-memo.md).
+- **Điều đã học:** dùng AI khác với adoption: có lượt dùng chưa phải là đã đổi cách làm, còn cần quy trình, người chịu trách nhiệm và số đo.

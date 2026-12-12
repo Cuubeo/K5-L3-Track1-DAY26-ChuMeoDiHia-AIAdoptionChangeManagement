@@ -75,7 +75,7 @@
 | W1.2 Tạo nháp | Người viết | Claude soạn từ phiếu; chỗ thiếu căn cứ ghi `[THIẾU NGUỒN]` | Nháp đủ tiêu chí và không vượt phạm vi trong phiếu |
 | W2.1 Tự kiểm | Người viết | Claude có thể liệt kê nhận định cần kiểm, không được tự xác nhận | Mỗi số liệu, nhận định có nguồn hoặc bị xóa |
 | W2.2 Kiểm chéo | Người kiểm | Không | Số liệu, định nghĩa khớp nguồn và các mục liên quan thì duyệt; không thì trả lại kèm lý do |
-| W3 Ghép và nộp | Nhóm trưởng | Không | Chỉ ghép mục đã duyệt; checklist đạt |
+| W3 Ghép và nộp | Nhóm trưởng (mục do nhóm trưởng viết thì thành viên còn lại rà) | Không | Chỉ ghép mục đã duyệt; đối chiếu lại nguồn từng mục, ghi lỗi vào sổ và sửa trước khi nộp; checklist đạt |
 
 ## 4. Bàn giao và kiểm soát
 
@@ -97,15 +97,38 @@
 
 | Mốc | Việc phải xong | Phụ trách | Dữ liệu cần xem | Điều kiện qua | Nếu không qua |
 |---|---|---|---|---|---|
-| Ngày 30 | Đo baseline theo cách làm cũ; thống nhất mẫu phiếu và sổ lỗi | Nhóm trưởng | Ít nhất 10 mục theo AS-IS, kèm câu lệnh đầu tiên và ghi chú đối chiếu nguồn | Có baseline, cách tính thống nhất và kết luận về `A1`, `A2` | Đo thêm, chưa đổi quy trình |
+| Ngày 30 (11/01/2027) | Đo baseline theo cách làm cũ; thống nhất mẫu phiếu và sổ lỗi | Bùi Anh Dũng đo; nhóm trưởng chốt mẫu | Ít nhất 10 mục theo AS-IS, kèm câu lệnh đầu tiên và ghi chú đối chiếu nguồn | Có baseline, cách tính thống nhất và kết luận về `A1`, `A2` | Đo thêm, chưa đổi quy trình |
 | Ngày 60 | Chạy TO-BE trên một báo cáo lab | Người viết, người kiểm | Phiếu, sổ lỗi, thời gian mỗi mục | Ít nhất 80% số mục đi đủ bước; không nhận định thiếu nguồn nào lọt bản nộp | Sửa bước bị bỏ qua, chạy lại |
 | Ngày 90 | So trước và sau, quyết định mở rộng | Cả nhóm | Chỉ số ở Khối B | Đạt ngưỡng ở Khối B và không có sự cố dữ liệu | Quay về viết tay ở loại mục không đạt |
 
 ## 6. Chỉ số và mốc quyết định · Khối B
 
-_Phần của Bùi Anh Dũng: chỉ số `M#`, baseline, target, owner, hành động và luật Tiếp tục/Sửa/Dừng._
+| Trường | M1 · Duyệt ngay lần đầu | M2 · Lỗi lọt sau duyệt |
+|---|---|---|
+| Cấp, nối với | Sản phẩm · `A1` | Workflow · `A2` |
+| Công thức (%) | Số mục có nháp Claude được duyệt ngay lần kiểm đầu / số mục có nháp Claude đã kiểm lần đầu | Số mục đã duyệt còn ít nhất một lỗi / số mục đã duyệt |
+| Kỳ đo | Mỗi báo cáo lab; chốt ở ngày 30, 60, 90 | Mỗi báo cáo lab; chốt ở ngày 30, 60, 90 |
+| Baseline | `Chưa đo`. Bùi Anh Dũng đo trên ít nhất 10 mục làm theo AS-IS, trước 11/01/2027 | `Chưa đo`. Cùng mẫu, cùng người đo, cùng hạn |
+| Target (ngày 90) | Từ 70% trở lên và cao hơn baseline | Tối đa 10% và không cao hơn baseline |
+| Ngưỡng xấu | Dưới 70% hoặc không cao hơn baseline | Trên 10% |
+| Dữ liệu đo | Sổ lỗi: mã mục, có dùng Claude không, kết quả kiểm lần đầu, lý do trả lại | Sổ lỗi: mã mục, lỗi tìm thấy khi rà lúc ghép hoặc sau khi nộp, loại lỗi |
+| Owner | Bùi Anh Dũng | Bùi Phước Anh |
+| Hành động khi xấu | Đọc lý do trả lại, sửa mẫu phiếu mục; loại mục vẫn bị trả lại thì viết tay | Rà lại toàn bộ mục trước khi nộp, siết tiêu chí kiểm chéo W2.2 |
 
-Khối A đã dùng hai mã, cần định nghĩa đủ ở đây:
+**Quy tắc tính**
 
-- `M1` (cấp sản phẩm, nối `A1`): số nháp Claude được duyệt ngay lần kiểm đầu / số nháp Claude đã kiểm.
-- `M2` (cấp workflow, nối `A2`): số mục còn lỗi bị phát hiện sau khi đã duyệt / số mục đã duyệt.
+- **Lỗi** gồm: số liệu, trích dẫn hoặc nhận định không truy được nguồn hoặc sai so với nguồn; định nghĩa lệch giữa các mục; thiếu tiêu chí rubric; viết lệch hoặc vượt phạm vi.
+- Baseline và pilot dùng cùng định nghĩa lỗi, cùng bước rà lúc ghép. Ở baseline, "được duyệt" nghĩa là người còn lại đã đọc kiểm, chấm theo danh sách lỗi trên.
+- Mục không dùng Claude ghi riêng, không tính vào M1. Mẫu số bằng 0 thì ghi "không tính được", không ghi 0%.
+
+### Luật quyết định
+
+Xét theo thứ tự từ trên xuống. M1 tốt mà M2 xấu thì **ưu tiên M2: Sửa**.
+
+| Thứ tự | Điều kiện | Khi nào xét | Quyết định và hành động | Người làm · kiểm lại |
+|---|---|---|---|---|
+| 1 | Dữ liệu cá nhân hoặc dữ liệu không được phép bị đưa vào Claude hay repo; hoặc số liệu, trích dẫn, nguồn bịa lọt vào bản nộp | Ngay khi phát hiện | **Dừng:** ngừng dùng Claude, viết tay từ phiếu mục và nguồn, gỡ hoặc đính chính nội dung | Người phát hiện báo nhóm trưởng · chỉ thử lại khi đã sửa kiểm soát và cả nhóm đồng ý |
+| 2 | M2 trên 10% | Mỗi báo cáo | **Sửa:** không mở rộng, sửa bước kiểm, chạy lại trên báo cáo kế tiếp | Bùi Phước Anh · báo cáo kế tiếp |
+| 3 | M1 dưới 70% hoặc không cao hơn baseline | Ngày 60 và 90; dưới 50% thì sửa ngay | **Sửa:** đổi mẫu phiếu mục, chạy lại | Bùi Anh Dũng · báo cáo kế tiếp |
+| 4 | Chưa có baseline hoặc dưới 10 mục dùng Claude | Mỗi mốc | **Chưa đủ bằng chứng:** tiếp tục đo, không mở rộng | Bùi Anh Dũng · mốc kế tiếp |
+| 5 | M1 và M2 đều đạt target, không có sự cố ở dòng 1 | Ngày 90 | **Tiếp tục** và được mở rộng sang báo cáo lab khác | Cả nhóm · xét lại sau mỗi báo cáo |
