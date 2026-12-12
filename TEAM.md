@@ -1,23 +1,25 @@
 # TEAM — Danh sách thành viên nhóm
 
-**Bắt buộc:** giữ tệp `TEAM.md` ở thư mục gốc của fork nộp bài. Liệt kê đầy đủ mọi thành viên, **bao gồm nhóm trưởng**. Thêm hoặc bớt dòng cho đúng số người thực tế; không để dòng điền mẫu trong bản nộp.
-
-- **Tên nhóm:** …
-- **Nhóm trưởng:** …
+- **Tên nhóm:** ChuMeoDiHia
+- **Nhóm trưởng:** Bùi Phước Anh
 
 ## Thành viên
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 |---:|---|---|---|---|
-| 1 | … | … | Nhóm trưởng | … |
-| 2 | … | … | … | … |
+| 1 | Bùi Phước Anh | 2A202604102 | Nhóm trưởng · điều phối, workflow | Phạm vi, chẩn đoán và Khối A, workflow trước/sau, kiểm soát, lộ trình, nộp bài |
+| 2 | Bùi Anh Dũng | 2A202603687 | Đo lường và quyết định | Chỉ số và Khối B, luật Tiếp tục/Sửa/Dừng, memo, soát chéo nửa đầu |
 
 ## INDIVIDUAL — Đóng góp của từng thành viên
 
-Thêm một mục cho mỗi người trong bảng, kể cả nhóm trưởng. Ghi việc thực tế đã làm, không chỉ chép lại phân công ban đầu. Không cần tạo tệp riêng cho từng người.
+### BuiPhuocAnh-2A202604102
 
-### HoVaTen-MSSV
+- **Công việc đã làm:** chọn tình huống, phân công nhóm. Cung cấp các bài lab trước làm bằng chứng, rà mục 1–5 của dashboard do AI soạn nháp.
+- **Minh chứng:** [report/dashboard-v2.md](report/dashboard-v2.md), mục 1–5.
+- **Điều đã học:** Chưa ghi.
 
-- **Công việc đã làm:** …
-- **Minh chứng:** … *(tệp, mục trong dashboard/memo hoặc commit nếu có)*
-- **Điều đã học:** …
+### BuiAnhDung-2A202603687
+
+- **Công việc đã làm:** Chưa ghi.
+- **Minh chứng:** Chưa ghi.
+- **Điều đã học:** Chưa ghi.
