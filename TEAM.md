@@ -16,7 +16,7 @@
 
 - **Công việc đã làm:** chọn tình huống, phân công nhóm. Cung cấp các bài lab trước làm bằng chứng, rà mục 1–5 của dashboard do AI soạn nháp.
 - **Minh chứng:** [report/dashboard-v2.md](report/dashboard-v2.md), mục 1–5.
-- **Điều đã học:** Chưa ghi.
+- **Điều đã học:** triệu chứng khác nguyên nhân gốc: phải tách điều quan sát được khỏi phần suy luận và có cách kiểm lại.
 
 ### BuiAnhDung-2A202603687
 
